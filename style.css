@@ -1,0 +1,126 @@
+:root {
+    --bg-main: #f4f6f9;
+    --text-dark: #2c3e50;
+    --text-light: #7f8c8d;
+    --accent: #3498db;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    line-height: 1.6;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+header {
+    background-color: var(--white);
+    width: 100%;
+    max-width: 900px;
+    padding: 2rem;
+    border-radius: 8px 8px 0 0;
+    border-bottom: 3px solid var(--accent);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1.5rem;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    justify-content: center;
+}
+
+#image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--accent);
+}
+
+#image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#refe h2 {
+    font-size: 2rem;
+    color: var(--text-dark);
+}
+
+#refe h3 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--accent);
+}
+
+
+.big {
+    display: flex;
+    width: 100%;
+    max-width: 900px;
+    background-color: var(--white);
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    min-height: 500px;
+}
+
+.glob {
+    width: 35%;
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-right: 1px solid #e9ecef;
+}
+
+.details {
+    width: 65%;
+    padding: 2rem;
+}
+
+h3 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+ul {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+    color: var(--text-light);
+    position: relative;
+    padding-left: 1.2rem;
+}
+
+li::before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+}
+
